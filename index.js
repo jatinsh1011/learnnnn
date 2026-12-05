@@ -1,5 +1,5 @@
 const cba = {
-  user: "jatin",
+  user: "jatin2",
   greet() {
     return {
       greet2(name) {
